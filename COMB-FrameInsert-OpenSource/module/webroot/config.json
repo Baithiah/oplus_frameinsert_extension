@@ -1,0 +1,9 @@
+{
+  "modId": "oplus_frameinsert_extension",
+  "permissions": ["kernelsu.permission.SHELL"],
+  "title": "COMB · 插帧包名管理",
+  "exitConfirm": false,
+  "windowResize": true,
+  "historyFallback": true,
+  "historyFallbackFile": "index.html"
+}

@@ -1,0 +1,280 @@
+				"com.miHoYo.Yuanshen": {
+					"frameEr": {
+						"balance_low": {
+							"46": {
+								"60": {
+									"fi": 7,
+									"sr": "EXTREME_30"
+								},
+								"45": {
+									"fi": 7,
+									"sr": "EXTREME_30"
+								},
+								"30": {
+									"fi": 6,
+									"sr": "EXTREME_30"
+								},
+								"24": {
+									"fi": 0,
+									"sr": "EXTREME_30"
+								}
+							}
+						},
+						"high": {
+							"49": {
+								"60": {
+									"fi": 7,
+									"sr": "EXTREME_30"
+								},
+								"45": {
+									"fi": 7,
+									"sr": "EXTREME_30"
+								},
+								"30": {
+									"fi": 6,
+									"sr": "EXTREME_30"
+								},
+								"24": {
+									"fi": 0,
+									"sr": "EXTREME_30"
+								}
+							},
+							"47": {
+								"60": {
+									"fi": 9,
+									"sr": "EXTREME_30"
+								},
+								"45": {
+									"fi": 7,
+									"sr": "EXTREME_30"
+								},
+								"30": {
+									"fi": 6,
+									"sr": "EXTREME_30"
+								},
+								"24": {
+									"fi": 0,
+									"sr": "EXTREME_30"
+								}
+							}
+						},
+						"xMode": {
+							"49": {
+								"60": {
+									"fi": 9,
+									"sr": "EXTREME_60"
+								},
+								"45": {
+									"fi": 7,
+									"sr": "EXTREME_60"
+								},
+								"30": {
+									"fi": 6,
+									"sr": "EXTREME_60"
+								},
+								"24": {
+									"fi": 0,
+									"sr": "EXTREME_60"
+								}
+							}
+						}
+					},
+					"frameFirst": {
+						"balance_low": {
+							"46": {
+								"60": {
+									"frameInsert": 7,
+									"superResolution": "OFF",
+									"edr": "OFF",
+									"gpu": "KEEP"
+								},
+								"45": {
+									"frameInsert": 7,
+									"superResolution": "OFF",
+									"edr": "OFF",
+									"gpu": "KEEP"
+								},
+								"30": {
+									"frameInsert": 6,
+									"superResolution": "OFF",
+									"edr": "OFF",
+									"gpu": "KEEP"
+								},
+								"24": {
+									"frameInsert": 0,
+									"superResolution": "OFF",
+									"edr": "OFF",
+									"gpu": "KEEP"
+								}
+							}
+						},
+						"high": {
+							"49": {
+								"60": {
+									"frameInsert": 7,
+									"superResolution": "OFF",
+									"edr": "OFF",
+									"gpu": "KEEP"
+								},
+								"45": {
+									"frameInsert": 7,
+									"superResolution": "OFF",
+									"edr": "OFF",
+									"gpu": "KEEP"
+								},
+								"30": {
+									"frameInsert": 6,
+									"superResolution": "OFF",
+									"edr": "OFF",
+									"gpu": "KEEP"
+								},
+								"24": {
+									"frameInsert": 0,
+									"superResolution": "OFF",
+									"edr": "OFF",
+									"gpu": "KEEP"
+								}
+							},
+							"47": {
+								"60": {
+									"frameInsert": 9,
+									"superResolution": "OFF",
+									"edr": "OFF",
+									"gpu": "KEEP"
+								},
+								"45": {
+									"frameInsert": 7,
+									"superResolution": "OFF",
+									"edr": "OFF",
+									"gpu": "KEEP"
+								},
+								"30": {
+									"frameInsert": 6,
+									"superResolution": "OFF",
+									"edr": "OFF",
+									"gpu": "KEEP"
+								},
+								"24": {
+									"frameInsert": 0,
+									"superResolution": "OFF",
+									"edr": "OFF",
+									"gpu": "KEEP"
+								}
+							}
+						},
+						"xMode": {
+							"49": {
+								"60": {
+									"frameInsert": 9,
+									"superResolution": "OFF",
+									"edr": "OFF",
+									"gpu": "KEEP"
+								},
+								"45": {
+									"frameInsert": 7,
+									"superResolution": "OFF",
+									"edr": "OFF",
+									"gpu": "KEEP"
+								},
+								"30": {
+									"frameInsert": 6,
+									"superResolution": "OFF",
+									"edr": "OFF",
+									"gpu": "KEEP"
+								},
+								"24": {
+									"frameInsert": 0,
+									"superResolution": "OFF",
+									"edr": "OFF",
+									"gpu": "KEEP"
+								}
+							}
+						}
+					},
+					"imageFirst": {
+						"balance_low": {
+							"46": {
+								"60": {
+									"frameInsert": 0,
+									"superResolution": "EXTREME_30",
+									"edr": "OFF",
+									"gpu": "KEEP"
+								},
+								"45": {
+									"frameInsert": 0,
+									"superResolution": "EXTREME_30",
+									"edr": "OFF",
+									"gpu": "KEEP"
+								},
+								"30": {
+									"frameInsert": 0,
+									"superResolution": "EXTREME_30",
+									"edr": "OFF",
+									"gpu": "KEEP"
+								},
+								"24": {
+									"frameInsert": 0,
+									"superResolution": "EXTREME_30",
+									"edr": "OFF",
+									"gpu": "KEEP"
+								}
+							}
+						},
+						"high": {
+							"49": {
+								"60": {
+									"frameInsert": 0,
+									"superResolution": "EXTREME_60",
+									"edr": "OFF",
+									"gpu": "KEEP"
+								},
+								"45": {
+									"frameInsert": 0,
+									"superResolution": "EXTREME_60",
+									"edr": "OFF",
+									"gpu": "KEEP"
+								},
+								"30": {
+									"frameInsert": 0,
+									"superResolution": "EXTREME_60",
+									"edr": "OFF",
+									"gpu": "KEEP"
+								},
+								"24": {
+									"frameInsert": 0,
+									"superResolution": "EXTREME_60",
+									"edr": "OFF",
+									"gpu": "KEEP"
+								}
+							}
+						},
+						"xMode": {
+							"49": {
+								"60": {
+									"frameInsert": 0,
+									"superResolution": "EXTREME_X_60",
+									"edr": "OFF",
+									"gpu": "KEEP"
+								},
+								"45": {
+									"frameInsert": 0,
+									"superResolution": "EXTREME_X_60",
+									"edr": "OFF",
+									"gpu": "KEEP"
+								},
+								"30": {
+									"frameInsert": 0,
+									"superResolution": "EXTREME_X_60",
+									"edr": "OFF",
+									"gpu": "KEEP"
+								},
+								"24": {
+									"frameInsert": 0,
+									"superResolution": "EXTREME_X_60",
+									"edr": "OFF",
+									"gpu": "KEEP"
+								}
+							}
+						}
+					}
+				}

@@ -1,0 +1,6 @@
+id=oplus_frameinsert_extension
+name=COMB-欧加真插帧模块
+version=1.0 Beta
+versionCode=100
+author=Baithiah
+description=在硬件允许的基础上，让有独立显示芯片手机的所有游戏，和支持GPU插帧手机的部分可接入游戏，获得游戏助手插帧。
