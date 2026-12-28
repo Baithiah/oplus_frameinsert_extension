@@ -14,6 +14,9 @@
 This repository archives one version; historical iterations are not the
 source of truth for the current implementation.
 
+No built ZIP is committed or attached to the Release. Run `sh build.sh` locally
+to generate the flashable package when needed.
+
 ## License
 
 The project is licensed under GPL-3.0; see the root `LICENSE`. The OEM config

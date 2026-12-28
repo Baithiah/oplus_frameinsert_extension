@@ -1,5 +1,7 @@
 # COMB-欧加真插帧模块 · 开源仓库
 
+[English](README.md) | [简体中文](README.zh.md)
+
 > **文档时间戳（内容截止）：2026-12-26 23:59:59 CST (UTC+8)**
 > **打包生成时间戳：2026-12-28 19:52:31 CST (UTC+8)**
 > 本仓库所述设计、原始资料、事实基线、红线，范围截至 2026-12-26；
@@ -14,7 +16,7 @@
 | 版本 | `1.0 Beta` (versionCode=100) |
 | 作者 | Baithiah |
 | 许可 | GPL-3.0（见 [LICENSE](LICENSE)） |
-| 可刷产物 | `sh build.sh` 生成，或下载 Release 中的模块 zip |
+| 本地构建 | `sh build.sh`（仅本地生成；仓库和 Release 不附安装包） |
 
 ## 这个仓库解决什么问题
 
@@ -91,3 +93,5 @@ module/     可刷模块完整源码（71 文件）
 original/   最原始输入与事实基线
 docs/       分章细化文档
 ```
+
+英文文档索引：[docs/en/README.md](docs/en/README.md)。

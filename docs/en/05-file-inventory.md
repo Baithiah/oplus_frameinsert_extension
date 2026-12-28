@@ -11,7 +11,7 @@
 - `module/`: 71-file flashable module source.
 - `original/`: extraction, reference, and recovery materials.
 - `docs/`: detailed Chinese chapters and English companion chapters.
-- `dist/`: packaged module archive.
+- `dist/`: ignored local build output; no packaged archive is committed.
 
 ## Module files
 

@@ -1,5 +1,7 @@
 # COMB OPlus Frame Insertion Module
 
+[English](README.md) | [简体中文](README.zh.md)
+
 > Documentation cutoff: 2026-12-26 23:59:59 CST (UTC+8)
 > Archive generated: 2026-12-28 19:52:31 CST (UTC+8)
 
@@ -22,9 +24,9 @@ patches the three system configuration files from the target device's own
 - `original/`: source baselines, read-only extraction and recovery tools.
 - `docs/`: detailed Chinese documentation and its English companion edition
   under [`docs/en/`](docs/en/).
-- `dist/`: the packaged module archive.
 
-The original Chinese README is preserved as [`README.zh.md`](README.zh.md).
+Built ZIP archives are not committed or attached to the Release. Run
+[`sh build.sh`](build.sh) to generate one locally when needed.
 The module's Chinese and English UI dictionaries remain separate and are used
 by its install-time language selection; neither language is replaced.
 
