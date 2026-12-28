@@ -1,0 +1,7 @@
+COMB OPlus Frame Insertion Module
+version=1.0 Beta
+versionCode=100
+moduleId=oplus_frameinsert_extension
+content-cutoff=2026-12-26 23:59:59 CST (UTC+8)
+build-timestamp=2026-12-28 19:52:31 CST (UTC+8)
+license=GPL-3.0
